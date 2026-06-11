@@ -143,11 +143,3 @@
 ```
 
 ---
-
-<div align="center">
-
-*"Dữ liệu tài chính không bao giờ được sai lệch."* — Triết lý thiết kế LaraHRM
-
-⭐ **Nếu thấy project hữu ích, hãy cho mình một ngôi sao nhé!**
-
-</div>
