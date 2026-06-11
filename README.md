@@ -14,9 +14,8 @@
 ## 🧑‍💻 Về mình
 
 - 🎓 Sinh viên ngành **Kỹ thuật Phần mềm** — Đại học Công nghiệp TP.HCM (IUH)
-- 💡 Thích xây dựng hệ thống **phức tạp về nghiệp vụ**: HRM, E-commerce, Realtime
-- 🔭 Đang phát triển: **LaraHRM** — Hệ thống Quản trị Nhân sự & Tiền lương
-- 🌱 Đang học thêm: **System Design**, **Docker**, **CI/CD**
+- 💡 Đã xây dựng hệ thống : HRM, E-commerce, Realtime
+- 🌱 Đang học thêm: **System Design**, **Docker**, **CI/CD**,  **DevOps**,
 - ⚡ Fun fact: Mình thích code lúc đêm khuya hơn ban ngày ☕
 
 ---
